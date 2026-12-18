@@ -1,0 +1,8 @@
+{
+  "name": "SupportSphere AI",
+  "description": "Autonomous IT Helpdesk & Intelligent Troubleshooting Agent powered by Gemini Function Calling, RAG, persistent memory, and real-time diagnostic tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

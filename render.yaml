@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: supportsphere-ai-backend
+    env: python
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-4-hydrogen
+      - key: DATABASE_URL
+        value: sqlite:///./supportsphere.db
+      - key: CHROMA_PERSIST_DIRECTORY
+        value: ./chroma_db
+      - key: FRONTEND_ORIGIN
+        sync: false
